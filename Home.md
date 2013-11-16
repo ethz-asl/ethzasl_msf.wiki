@@ -8,3 +8,13 @@ This paper gives a high-level overview: [2013_IROS_lynen_modular_sensor_fusion](
 The error state representation follows the derivations in this paper of [Stephan Weiss](http://publications.asl.ethz.ch/files/weiss12realtime.pdf).
 
 As long as this wiki is under construction, please refer to http://wiki.ros.org/ethzasl_sensor_fusion
+
+If you use this software in a scientific publication, please cite the following paper:
+```
+@INPROCEEDINGS{lynen13robust,
+   Author = {S Lynen and M Achtelik and S Weiss and M Chli and R Siegwart},
+   Title = {A Robust and Modular Multi-Sensor Fusion Approach Applied to MAV Navigation},
+   Booktitle = {Proc. of the IEEE/RSJ Conference on Intelligent Robots and Systems (IROS)},
+   Year = {2013}
+}
+```
