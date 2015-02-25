@@ -5,7 +5,7 @@ This package contains a sensor fusion framework based on an Extended Kalman Filt
 The API is documented here: http://ethz-asl.github.io/ethzasl_msf
 
 ### Tutorials
-As long as this wiki is under construction, please refer to http://wiki.ros.org/ethzasl_sensor_fusion
+http://wiki.ros.org/ethzasl_sensor_fusion/Tutorials/Introductory%20Tutorial%20for%20Multi-Sensor%20Fusion%20Framework
 
 ### References
 This paper gives a high-level overview: [2013_IROS_lynen_modular_sensor_fusion](https://github.com/ethz-asl/ethzasl_msf/raw/master/2013_IROS_lynen_modular_sensor_fusion.pdf)
