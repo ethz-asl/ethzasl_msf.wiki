@@ -1,4 +1,4 @@
-# Parameter files (WIP)
+# Parameter files
 
 This page provides a sample parameter file for MSF with detailed description of the meaning of the parameters. In addition it gives heuristics on how to choose them where possible. A sample parameter file can be found in the repository (https://github.com/ethz-asl/ethzasl_msf/tree/feature/fault_tolerant_fusion/msf_updates/params/sample_params). For an introduction on how to run MSF refer to the [[Setup for GPS and ROVIO]] page.
 
