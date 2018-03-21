@@ -3,7 +3,7 @@
 This page briefly explains the parameters of the 3 codes used for testing purposes. The parameters of MSF are explained
 on the [[Parameter files]] page. Note that these codes are not needed in order for the system to work and are only
 useful for testing purposes. On [[Setup for GPS and ROVIO]] the steps to include these codes are denoted with a "*".
-Sample parameter files are available on the repository (put link)
+Sample parameter files are available on the repository (https://github.com/ethz-asl/ethzasl_msf/tree/feature/fault_tolerant_fusion/msf_updates/params/sample_params)
 
 ## Noise Drift Handler
 The noise drift handler code currently supports 4 in- and ouput types: pose, position, transform and NavSatFix. They all have very similar parameters. Below the parameters will only be listed once, where type should be replaced by the corresponding message type. In addition one will have to prepend /noise_drift_handler/ to all parameters i.e. type_noise_mean should be replaced /noise_drift_handler/pose_noise_mean for pose messages.
