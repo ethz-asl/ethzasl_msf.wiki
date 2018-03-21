@@ -1,4 +1,4 @@
-# Parameter files for additional test codes (WIP)
+# Parameter files for additional test codes
 
 This page briefly explains the parameters of the 3 codes used for testing purposes. The parameters of MSF are explained
 on the [[Parameter files]] page. Note that these codes are not needed in order for the system to work and are only
