@@ -1,12 +1,13 @@
 # Setup for GPS and ROVIO (WIP)
-This page provides a (very) simple guideline on how to run MSF using GPS position input and ROVIO pose input. For a general tutorial on MSF refer to its ROS wiki page (http://wiki.ros.org/ethzasl%20sensor%20fusion/Tutorials/Introductory%20Tutorial%20for%20Multi-Sensor%20Fusion%20Framework)
+This page provides a (very) simple guideline on how to run MSF using GPS position input and ROVIO pose input. For a general tutorial on MSF refer to its ROS [wiki page](http://wiki.ros.org/ethzasl%20sensor%20fusion/Tutorials/Introductory%20Tutorial%20for%20Multi-Sensor%20Fusion%20Framework)
 
 
 ## Prerequisits
-The following instructions assume that you have a catkin workspace with compiled ROVIO and MSF. In addition you need ROS installed on your system. The setup as below is tested for ROS kinetic. Instructions for setting up the work space as well as installing ROS can be found at the MAV tools wiki (https://github.com/ethz-asl/mav_tools/wiki). For a detailed description of ROVIO please refer to its wiki (https://github.com/ethz-asl/rovio/wiki).
+The following instructions assume that you have a catkin workspace with compiled ROVIO and MSF. In addition you need ROS installed on your system. The setup as below is tested for ROS kinetic. Instructions for setting up the work space as well as installing ROS can be found at the MAV tools [wiki](https://github.com/ethz-asl/mav_tools/wiki). For a detailed description of ROVIO please refer to its [wiki](https://github.com/ethz-asl/rovio/wiki).
 
-## Setup and Configuration files
-add description of launch and config files here
+## Launch and Configuration files
+Before running the system make sure that your configuration and launch files are properly set up. The core MSF parameters are described on the [[Parameter files]] page. If you want to run the system including test codes their parameters are described on the [[Test parameters]] page.
+An example for the launch file can be found on the repository (https://github.com/ethz-asl/ethzasl_msf/tree/feature/fault_tolerant_fusion/msf_updates/params/sample_params). Make sure that each node has an indivdual name in its Namespace. In addition make sure to properly remap all inputs.
 For a detailed description of the parameters and features of MSF see [[Parameter files]]
 
 ## Running the System
