@@ -7,7 +7,7 @@ The following instructions assume that you have a catkin workspace with compiled
 
 ## Launch and Configuration files
 Before running the system make sure that your configuration and launch files are properly set up. The core MSF parameters are described on the [[Parameter files]] page. If you want to run the system including test codes their parameters are described on the [[Testcode parameters]] page.
-An example for the launch file can be found on the [MSF repository](https://github.com/ethz-asl/ethzasl_msf/tree/feature/fault_tolerant_fusion/msf_updates/params/sample_params). Make sure that each node has an indivdual name in its Namespace. In addition make sure to properly remap all inputs.
+An example for the launch file can be found on the [MSF repository](https://github.com/ethz-asl/ethzasl_msf/blob/feature/fault_tolerant_fusion/msf_updates/launch/sample_launch.launch). Make sure that each node has an indivdual name in its Namespace. In addition make sure to properly remap all inputs.
 For a detailed description of the parameters and features of MSF see [[Parameter files]]
 
 ## Running the System
