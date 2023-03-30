@@ -14,7 +14,7 @@ http://wiki.ros.org/ethzasl_sensor_fusion/Tutorials/Introductory%20Tutorial%20fo
 
 This paper gives a high-level overview: [2013_IROS_lynen_modular_sensor_fusion](https://github.com/ethz-asl/ethzasl_msf/raw/master/2013_IROS_lynen_modular_sensor_fusion.pdf)
 
-The error state representation follows the derivations in this paper of [Stephan Weiss](https://ieeexplore.ieee.org/abstract/document/6225147).
+The error state representation follows the derivations in this paper of [Stephan Weiss](https://ieeexplore.ieee.org/document/6696917).
 
 If you use this software in a scientific publication, please cite the following paper:
 
